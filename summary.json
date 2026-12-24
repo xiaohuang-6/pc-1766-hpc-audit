@@ -1,0 +1,103 @@
+{
+  "schema": "cases",
+  "columns_desc": "",
+  "meta_sample": {
+    "problem": "PC-1766",
+    "task": 0,
+    "requested": 256,
+    "failed": 0
+  },
+  "shard_count": 4,
+  "total_records": 1024,
+  "has_failed_field": true,
+  "failed_total": 0,
+  "seed_total": 0,
+  "unique_seeds": 0,
+  "shards": [
+    {
+      "file": "results_0.json.gz",
+      "schema": "cases",
+      "records": 256
+    },
+    {
+      "file": "results_1.json.gz",
+      "schema": "cases",
+      "records": 256
+    },
+    {
+      "file": "results_2.json.gz",
+      "schema": "cases",
+      "records": 256
+    },
+    {
+      "file": "results_3.json.gz",
+      "schema": "cases",
+      "records": 256
+    }
+  ],
+  "numeric_stats": {
+    "beta": {
+      "count": 1024,
+      "min": 20.0,
+      "max": 540.0,
+      "mean": 200.0,
+      "std": 204.93901531919198
+    },
+    "case": {
+      "count": 1024,
+      "min": 0.0,
+      "max": 7.0,
+      "mean": 3.5,
+      "std": 2.29128784747792
+    },
+    "drift": {
+      "count": 1024,
+      "min": -0.000447766844,
+      "max": 0.000528534883,
+      "mean": 2.04825223940469e-05,
+      "std": 0.00015729303253570026
+    },
+    "heat": {
+      "count": 1024,
+      "min": 0.0267027477,
+      "max": 0.126389939,
+      "mean": 0.06481230172207035,
+      "std": 0.03185665939991991
+    },
+    "lambda": {
+      "count": 1024,
+      "min": 0.3,
+      "max": 5.0,
+      "mean": 2.6500000000000004,
+      "std": 2.3499999999999996
+    },
+    "mirror": {
+      "count": 1024,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "potential": {
+      "count": 1024,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "rep": {
+      "count": 1024,
+      "min": 0.0,
+      "max": 127.0,
+      "mean": 63.5,
+      "std": 36.94928957368463
+    },
+    "scattering": {
+      "count": 1024,
+      "min": 2.80461583,
+      "max": 31.416941,
+      "mean": 14.181982281044915,
+      "std": 10.02771100113963
+    }
+  }
+}
